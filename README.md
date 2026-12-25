@@ -25,7 +25,7 @@ and loaded enough data for meaningful visualization.
 ### Steps
 1. Build the image:
 ```shell
-  git clone https://github.com/brojyf/NetworkDashboard.git nd
+  git clone https://github.com/brojyf/network-dashboard.git nd
   cd nd/NetworkDashboard
   docker build -t network-dashboard . 
 ```
